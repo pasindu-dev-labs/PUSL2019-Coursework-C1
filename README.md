@@ -12,10 +12,10 @@ AI FreelanceHub is a marketplace for AI freelance work, built for PUSL2019 Infor
 
 | Account type | Username | Password | Dashboard after sign-in |
 | --- | --- | --- | --- |
-| Admin | `fh26_admin01` | `12345678` | **Administration** — manage accounts and marketplace listings, and view reports. |
-| Client | `fh26_client01` | `12345678` | **Client Dashboard** — manage projects and review proposals. |
-| Manager | `fh26_manager01` | `12345678` | **Manager dashboard** — view activity and revenue reports. |
-| Freelancer | `fh26_freelancer01` | `12345678` | **Freelancer Dashboard** — manage the profile, proposals, and assignments. |
+| Admin | `admin01` | `AdminDemo01!` | **Administration** — manage accounts and marketplace listings, and view reports. |
+| Client | `NSBM_Green_University` | `12345678` | **Client Dashboard** — manage projects and review proposals. |
+| Manager | `manager01` | `ManagerDemo01!` | **Manager dashboard** — view activity and revenue reports. |
+| Freelancer | `pasindu@gmail.com` | `12345678` | **Freelancer Dashboard** — manage the profile, proposals, and assignments. |
 
 These are coursework demo accounts from the [sample data script](sql/data_insert_sql.sql).
 
