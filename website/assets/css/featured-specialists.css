@@ -1,0 +1,145 @@
+/* Homepage preview */
+.hero-preview-card {
+  background: radial-gradient(ellipse at top right, #25466a 0%, transparent 58%),
+    linear-gradient(145deg, #162946, #101c34 74%);
+  border-color: #64799466;
+  border-radius: 22px;
+  padding: clamp(16px, 3vw, 26px);
+}
+
+.hero-match-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin: 0 0 12px;
+  flex-wrap: wrap;
+}
+
+.hero-match-heading .hero-match-label {
+  margin: 0;
+  color: #c4d2e4;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.hero-match-heading a {
+  color: #a5e5ff;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.hero-match-heading a:hover {
+  text-decoration: underline;
+}
+
+.hero-match-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 540px) {
+  .hero-match-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.hero-match-grid .hero-mini-card:not([hidden]):only-child,
+.hero-match-grid:not(:has(.hero-mini-card:not([hidden]) ~ .hero-mini-card:not([hidden]))) .hero-mini-card {
+  grid-column: 1 / -1;
+}
+
+.hero-match-grid .hero-mini-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 16px 13px;
+  text-align: left;
+  border: 1px solid #6589af70;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #233e61, #1a2d4b);
+  color: #fff;
+  transition: background .18s ease, border-color .18s ease;
+}
+
+.hero-match-grid .hero-mini-card[hidden] {
+  display: none;
+}
+
+.hero-mini-card:hover,
+.hero-mini-card:focus-visible {
+  background: #284a70;
+  border-color: #8dd9f7;
+}
+
+.hero-mini-card:focus-visible {
+  outline: 2px solid #8dd9f7;
+  outline-offset: 3px;
+}
+
+.hero-match-grid .hero-mini-card img {
+  width: 52px;
+  height: 52px;
+  margin: 0;
+  object-fit: cover;
+  border: 2px solid #91dafa;
+  box-shadow: 0 0 0 3px #8bdcf21c;
+}
+
+.hero-mini-card .hero-mini-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.hero-match-grid .hero-mini-card strong {
+  color: #fff;
+  font-size: 14px;
+}
+
+.hero-match-grid .hero-mini-card .role {
+  color: #c4d2e4;
+  font-size: 12px;
+  margin: 1px 0 6px;
+}
+
+.hero-match-grid .hero-mini-card .meta {
+  color: #b9e8fe;
+  display: block;
+  font-size: 11px;
+}
+
+.hero-mini-card:only-of-type img,
+.hero-match-grid:not(:has(.hero-mini-card:not([hidden]) ~ .hero-mini-card:not([hidden]))) .hero-mini-card img {
+  width: 62px;
+  height: 62px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-match-grid .hero-mini-card {
+    transition: none;
+  }
+}
+
+.home-specialist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-specialist-grid .specialist-card[hidden] {
+  display: none;
+}
+
+@media (min-width: 1100px) {
+  .home-specialist-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .home-specialist-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

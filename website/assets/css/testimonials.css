@@ -1,0 +1,15 @@
+.quote-author .testimonial-photo,
+.auth-testimonial-author .testimonial-photo {
+  display: block;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  border: 2px solid #b4caee;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.auth-testimonial-author .testimonial-photo {
+  border-color: #80b7e3;
+}
