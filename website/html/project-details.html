@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project details — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=mobile-login" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-ai">AI</span><span>FreelanceHub</span></a>
+      <nav id="nav-links" class="nav-links">
+        <a href="talent.html" class="nav-link">Find talent</a>
+        <a href="projects.html" class="nav-link active">Explore projects</a>
+        <a href="services.html" class="nav-link">AI services</a>
+        <a href="index.html#how-it-works" class="nav-link">How it works</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-link" style="font-weight: 600;">Log in</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: 52px;">
+    <nav class="breadcrumb">
+      <a href="projects.html">Explore projects</a>
+      <span>/</span>
+      <a href="projects.html" id="pd-cat">Generative AI</a>
+      <span>/</span>
+      <span style="color: var(--text-main); font-weight: 500;">Project details</span>
+    </nav>
+
+    <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap;">
+      <div>
+        <h1 id="pd-title" style="font-size: 30px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 8px;">AI customer support agent</h1>
+        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--text-muted);">
+          <span id="pd-meta">Layers · Posted 2 hours ago · Worldwide</span>
+          <span class="badge badge-green">✓ Payment verified</span>
+        </div>
+      </div>
+
+      <button class="btn btn-outline" id="pd-save-btn">♡ Save project</button>
+    </div>
+
+    <div class="detail-2col">
+      <!-- Left Overview Card -->
+      <section class="panel-card" style="padding: 28px;">
+        <h2 style="font-size: 18px; margin: 0 0 12px;">Project overview</h2>
+        <p id="pd-overview" style="color: var(--text-body); line-height: 1.65; margin: 0 0 24px;">
+          We're building a smarter support experience for our SaaS customers. We need an experienced AI engineer to create a reliable, retrieval-augmented support agent that answers questions using our knowledge base and internal documentation.
+        </p>
+
+        <h3 style="font-size: 15.5px; margin: 0 0 12px;">What you'll build</h3>
+        <ul class="cred-list" style="margin-bottom: 26px;">
+          <li>✓ A production-ready RAG pipeline with semantic search</li>
+          <li>✓ An AI agent integrated with our existing help center</li>
+          <li>✓ An evaluation framework for accuracy and hallucination detection</li>
+          <li>✓ Deployment documentation and a handover session</li>
+        </ul>
+
+        <h3 style="font-size: 15.5px; margin: 0 0 10px;">The right expertise</h3>
+        <p style="color: var(--text-body); line-height: 1.6; margin: 0 0 16px;">
+          You have shipped LLM applications and care about reliable outcomes, not just impressive demos. Experience with OpenAI, LangChain and vector databases is essential. Clear communication and thoughtful documentation matter.
+        </p>
+
+        <div class="tags-row" id="pd-skills">
+          <span class="skill-tag skill-tag-blue">OpenAI</span>
+          <span class="skill-tag skill-tag-blue">LangChain</span>
+          <span class="skill-tag skill-tag-blue">Python</span>
+          <span class="skill-tag skill-tag-blue">Pinecone</span>
+          <span class="skill-tag skill-tag-blue">RAG</span>
+        </div>
+
+        <div class="project-specs-row">
+          <div>
+            <strong id="pd-exp">Expert</strong>
+            <span>Experience level</span>
+          </div>
+          <div>
+            <strong id="pd-duration">4–6 weeks</strong>
+            <span>Project duration</span>
+          </div>
+          <div>
+            <strong id="pd-contract">Fixed price</strong>
+            <span>Contract type</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar -->
+      <aside style="display: flex; flex-direction: column; gap: 18px;">
+        <div class="panel-card">
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 6px;">PROJECT BUDGET</div>
+          <div id="pd-budget" style="font-size: 28px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 4px;">$5,000–$8,000</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 18px;">Fixed price · Milestone payments</div>
+
+          <button class="btn btn-primary btn-block" data-modal-open="proposal-modal" style="margin-bottom: 10px;">Submit a proposal →</button>
+          <button class="btn btn-outline btn-block" data-modal-open="question-modal">Ask a question</button>
+
+          <div style="border-top: 1px solid var(--border-light); margin-top: 18px; padding-top: 14px; font-size: 12.5px; color: var(--text-muted); display:flex; flex-direction:column; gap:6px;">
+            <span id="pd-proposals-count">12 proposals received</span>
+            <span id="pd-shortlist">Shortlisting starts Nov 25, 2026</span>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 12px;">About the client</h3>
+          <div style="font-size: 17px; font-weight: 700; margin-bottom: 4px;" id="pd-client">Layers</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 10px;" id="pd-client-meta">SaaS &amp; technology · San Francisco, US</div>
+          <div style="font-size: 13px; font-weight: 600; margin-bottom: 8px;"><span style="color:#f59e0b;">★</span> 4.9 · <span style="font-weight:400; color:var(--text-muted);">24 reviews</span></div>
+          <div style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 14px;">$120k+ spent &nbsp;•&nbsp; 38 hires</div>
+          <div style="font-size: 12px; color: var(--text-subtle);">Member since March 2023</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Submit Proposal Modal -->
+  <div class="modal-backdrop" id="proposal-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Submit a proposal</h3>
+        <button class="modal-close" data-modal-close>×</button>
+      </div>
+      <form id="proposal-submit-form">
+        <div class="form-group">
+          <label class="form-label">Your proposed bid (LKR)</label>
+          <input type="number" min="0.01" step="0.01" id="prop-bid-input" class="form-control" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Estimated delivery timeline</label>
+          <input type="number" id="prop-days-input" class="form-control" min="1" max="365" placeholder="Days" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Cover letter &amp; technical approach</label>
+          <textarea id="prop-note-input" class="form-control" rows="4" required placeholder="Outline your architecture, evaluation strategy, and similar AI deployments..."></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn btn-outline btn-sm" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Submit proposal →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Ask Question Modal -->
+  <div class="modal-backdrop" id="question-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Ask the client a question</h3>
+        <button class="modal-close" data-modal-close>×</button>
+      </div>
+      <form id="ask-q-form">
+        <div class="form-group">
+          <label class="form-label">Your question</label>
+          <textarea class="form-control" rows="3" required placeholder="Ask about dataset format, API integrations, or compliance needs..."></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn btn-outline btn-sm" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Send question</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

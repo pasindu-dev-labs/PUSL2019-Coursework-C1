@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create your account — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+  <link rel="stylesheet" href="../assets/css/testimonials.css?v=photos" />
+</head>
+<body class="auth-page">
+  <header class="auth-topbar">
+    <a href="index.html" class="brand-logo">
+      <span class="brand-ai">AI</span>
+      <span>FreelanceHub</span>
+    </a>
+    <div class="auth-topbar-right">
+      <span>Already have an account?</span>
+      <a href="login.html">Log in</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <!-- Left Dark Navy Panel -->
+    <section class="auth-dark-panel">
+      <div>
+        <div class="auth-eyebrow">THE NEXT CHAPTER OF WORK</div>
+        <h1>Your expertise.<br />A world of possibility.</h1>
+        <p class="auth-dark-sub">
+          Join a community where ambitious AI ideas meet exceptional independent talent.
+        </p>
+
+        <ul class="auth-checks">
+          <li>
+            <span class="auth-check-icon">✓</span>
+            <span>Specialists in every AI discipline</span>
+          </li>
+          <li>
+            <span class="auth-check-icon">✓</span>
+            <span>Secure milestones and protected payments</span>
+          </li>
+          <li>
+            <span class="auth-check-icon">✓</span>
+            <span>One workspace, from brief to breakthrough</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="auth-testimonial">
+          <p>“The best career move I made was finding a community that values specialist skills.”</p>
+          <div class="auth-testimonial-author">
+            <img class="testimonial-photo" src="../assets/img/testimonial-moshitha.jpg" alt="" width="52" height="52" />
+            <div>
+              <strong>Moshitha Sejan</strong>
+              <span>Generative AI Engineer · Top rated</span>
+            </div>
+          </div>
+        </div>
+        <div class="auth-trusted">Trusted by 12,000+ independent AI specialists</div>
+      </div>
+    </section>
+
+    <!-- Right Sign Up Form -->
+    <section class="auth-form-wrap">
+      <h2>Create your account</h2>
+      <p class="auth-form-sub">Your next opportunity starts here.</p>
+
+      <form id="signup-form">
+        <div class="form-group">
+          <label class="form-label" for="signup-username">Username</label>
+          <input class="form-control" id="signup-username" name="username" autocomplete="username" minlength="3" maxlength="32" aria-describedby="signup-username-error" required>
+          <div class="form-hint" id="signup-username-error" role="alert" style="color: #991b1b;"></div>
+        </div>
+        <div class="form-group">
+          <span class="form-label">I'm here to</span>
+          <div class="role-selector" id="role-selector">
+            <div class="role-card active" data-role="freelancer">
+              <div class="role-card-head">
+                <span class="role-radio"></span>
+                <span>Work as a freelancer</span>
+              </div>
+              <small>Find projects &amp; offer services</small>
+            </div>
+            <div class="role-card" data-role="client">
+              <div class="role-card-head">
+                <span class="role-radio"></span>
+                <span>Hire AI talent</span>
+              </div>
+              <small>Bring your AI ideas to life</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="signup-name">Full name</label>
+          <input class="form-control" id="signup-name" type="text" placeholder="Your full name" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="signup-email">Email address</label>
+          <input class="form-control" id="signup-email" type="email" placeholder="you@company.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="signup-password">Password</label>
+          <div class="input-wrap">
+            <input class="form-control" id="signup-password" type="password" placeholder="Create a strong password" required minlength="8" />
+            <button type="button" class="password-toggle" id="toggle-signup-pw" aria-label="Toggle password">👁</button>
+          </div>
+          <div class="form-hint">At least 8 characters, with a number and a symbol.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" checked required />
+            <span style="font-size: 12px; color: var(--text-muted);">
+              I agree to the <a href="#" style="color: var(--primary);">Terms of Service</a> and <a href="#" style="color: var(--primary);">Privacy Policy</a>.
+            </span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Create account →</button>
+      </form>
+
+      <div class="auth-divider">or</div>
+
+      <button type="button" class="btn-google" id="google-signup-btn">
+        <span style="color: #2563eb; font-weight: 800; font-size: 15px;">G</span>
+        <span>Continue with Google</span>
+      </button>
+    </section>
+  </main>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

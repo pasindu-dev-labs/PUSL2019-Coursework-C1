@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit profile | AI FreelanceHub</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/live.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-ai">AI</span> FreelanceHub</a>
+    </div>
+  </header>
+  <main class="container account-profile">
+    <div class="profile-heading">
+      <a id="profile-back" class="nav-link" href="index.html"><span aria-hidden="true">←</span> Back to dashboard</a>
+      <h1>Edit profile</h1>
+    </div>
+    <section class="panel-card profile-editor" aria-label="Profile settings">
+      <form id="profile-edit-form" class="live-form">
+        <fieldset id="profile-fields" disabled>
+          <div class="profile-photo-edit">
+            <div class="profile-avatar-frame">
+              <img id="profile-preview" class="avatar" alt="Profile picture preview" width="112" height="112">
+            </div>
+            <div class="profile-photo-controls">
+              <label class="form-label" for="profile-photo">Profile picture</label>
+              <input id="profile-photo" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="profile-photo-help">
+              <small id="profile-photo-help">JPG, PNG, or WebP up to 1 MB.</small>
+              <button id="profile-remove" class="btn btn-outline btn-sm" type="button" hidden>Remove photo</button>
+            </div>
+          </div>
+          <div class="profile-details-fields">
+            <label class="form-group" for="profile-name">
+              <span class="form-label">Display name</span>
+              <input id="profile-name" class="form-control" name="name" autocomplete="name" maxlength="100" required>
+            </label>
+            <label class="form-group" for="profile-location">
+              <span class="form-label">Location</span>
+              <input id="profile-location" class="form-control" name="location" placeholder="City or country" maxlength="100">
+            </label>
+            <label class="form-group" for="profile-description">
+              <span class="form-label">About me</span>
+              <textarea id="profile-description" class="form-control" name="description" rows="5" placeholder="Tell us a little about yourself" maxlength="2000"></textarea>
+            </label>
+          </div>
+          <div class="profile-actions">
+            <p id="profile-saved" role="status"></p>
+            <button class="btn btn-primary" type="submit">Save profile</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

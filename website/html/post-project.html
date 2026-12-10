@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post a project — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <div class="workspace-shell">
+    <aside class="sidebar" id="workspace-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-ai-light">AI</span>
+          <span style="color: #ffffff;">FreelanceHub</span>
+        </a>
+      </div>
+
+      <div class="switcher-menu-wrap">
+        <button type="button" class="workspace-switcher" data-switcher-toggle>
+          <span>Client workspace</span>
+          <span>⌄</span>
+        </button>
+        <div class="switcher-dropdown">
+          <a href="client-dashboard.html" class="active">Client workspace</a>
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="admin-reports.html">Admin &amp; Analytics</a>
+        </div>
+      </div>
+
+      <div class="sidebar-section-label">WORKSPACE</div>
+      <nav class="sidebar-nav">
+        <a href="client-dashboard.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>⊞</span><span>Overview</span></span>
+        </a>
+        <a href="post-project.html" class="sidebar-link active">
+          <span class="sidebar-link-left"><span>💼</span><span>Projects</span></span>
+        </a>
+        <a href="client-dashboard.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>📄</span><span>Proposals</span></span>
+        </a>
+        <a href="messages.html?role=client" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💬</span><span>Messages</span></span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a href="payments.html?role=client" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💳</span><span>Payments</span></span>
+        </a>
+        <a href="talent.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>⚙</span><span>Find talent</span></span>
+        </a>
+      </nav>
+
+      <div class="sidebar-help-box">
+        <p>A little help goes a long way.</p>
+        <a href="index.html#how-it-works">Visit the help center ↗</a>
+      </div>
+
+      <div class="sidebar-user">
+        <img class="avatar avatar-sm" data-avatar="emily" alt="Emily Park" />
+        <div>
+          <strong>Emily Park</strong>
+          <span>Client</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace-main">
+      <header class="workspace-topbar">
+        <div style="display:flex; align-items:center; gap:12px; flex:1;">
+          <button id="sidebar-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+          <div class="topbar-search">
+            <span>🔍</span>
+            <input type="text" placeholder="Search projects, people or messages" />
+            <span class="kbd-hint">⌘ K</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <a href="index.html#how-it-works" style="font-size: 13px; color: var(--text-muted);">Help center</a>
+          <button type="button" class="btn-ghost" style="border:none; cursor:pointer; font-size:16px;" onclick="AIHubUI.showToast('All drafts auto-saved')">🔔</button>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <img class="avatar avatar-sm" data-avatar="emily" alt="Emily Park" />
+            <span style="color: var(--text-muted); font-size:12px;">⌄</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <div class="workspace-header">
+          <div>
+            <h1>Post a project</h1>
+            <p>Tell the right AI specialists what you're building.</p>
+          </div>
+          <button type="button" class="btn btn-outline" id="save-draft-btn">Save draft</button>
+        </div>
+
+        <!-- Stepper Bar -->
+        <div class="stepper-card" id="post-stepper">
+          <button type="button" class="step-tab active" data-step="1">1 &nbsp;Project details</button>
+          <button type="button" class="step-tab" data-step="2">2 &nbsp;Skills &amp; expertise</button>
+          <button type="button" class="step-tab" data-step="3">3 &nbsp;Budget &amp; timeline</button>
+          <button type="button" class="step-tab" data-step="4">4 &nbsp;Review &amp; publish</button>
+        </div>
+
+        <form id="post-project-form" class="detail-2col" style="grid-template-columns: 1.75fr 1fr;">
+          <!-- Left Form Card -->
+          <section class="panel-card" style="padding: 26px;">
+            <h2 style="font-size: 18px; margin: 0 0 20px;">Give your project a clear starting point</h2>
+
+            <div class="form-group">
+              <label class="form-label" for="pp-title">Project title</label>
+              <input class="form-control" id="pp-title" type="text" maxlength="150" required />
+            </div>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div class="form-group">
+                <label class="form-label" for="pp-category">AI category</label>
+                <select class="form-control" id="pp-category">
+                  <option value="Generative AI" selected>Generative AI</option>
+                  <option value="Machine learning">Machine learning</option>
+                  <option value="Computer vision">Computer vision</option>
+                  <option value="NLP & language">NLP &amp; language</option>
+                  <option value="Data science">Data science</option>
+                  <option value="AI automation">AI automation</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="pp-exp">Experience level</label>
+                <select class="form-control" id="pp-exp">
+                  <option value="Expert" selected>Expert</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Entry level">Entry level</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pp-desc">Project description</label>
+              <textarea class="form-control" id="pp-desc" rows="5" placeholder="Describe what you're building, the problem you're solving and what success looks like.&#10;&#10;Example: We need an AI agent that answers customer questions using our knowledge base, with accurate citations and a clear escalation path."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Required skills</label>
+              <div class="skill-chip-input-box" id="skills-box">
+                <span class="skill-tag" data-skill="OpenAI">OpenAI <button type="button" onclick="removeSkill(this)" style="border:none;background:none;cursor:pointer;color:var(--text-muted);">×</button></span>
+                <span class="skill-tag" data-skill="LangChain">LangChain <button type="button" onclick="removeSkill(this)" style="border:none;background:none;cursor:pointer;color:var(--text-muted);">×</button></span>
+                <span class="skill-tag" data-skill="Python">Python <button type="button" onclick="removeSkill(this)" style="border:none;background:none;cursor:pointer;color:var(--text-muted);">×</button></span>
+                <button type="button" class="skill-chip-add" id="add-skill-btn">+ Add skill</button>
+              </div>
+            </div>
+
+            <div class="dropzone" id="file-dropzone">
+              <input type="file" id="pp-file" hidden accept=".pdf,.docx,.png,.jpg" />
+              <div style="font-size: 13.5px; font-weight: 600; color: var(--primary); margin-bottom: 4px;" id="dropzone-label">
+                ↑ Drop files here, or browse
+              </div>
+              <div style="font-size: 11.5px; color: var(--text-subtle);">PDF, DOCX, PNG · Up to 20 MB</div>
+            </div>
+          </section>
+
+          <!-- Right Column -->
+          <aside>
+            <div class="tip-card">
+              <h3>A great brief attracts great talent.</h3>
+              <ul class="tip-list">
+                <li>✓ Start with the outcome you need</li>
+                <li>✓ Share relevant context and examples</li>
+                <li>✓ Be specific about deliverables</li>
+                <li>✓ Set a realistic budget and timeline</li>
+              </ul>
+            </div>
+
+            <div class="panel-card">
+              <h3 style="font-size: 16px; margin: 0 0 16px;">Budget &amp; timeline</h3>
+
+              <div class="form-group">
+                <label class="form-label" for="pp-budget">Budget (LKR)</label>
+                <input class="form-control" id="pp-budget" type="number" min="0.01" step="0.01" required />
+              </div>
+
+              <div class="form-group" style="margin-bottom: 20px;">
+                <label class="form-label" for="pp-duration">Expected duration</label>
+                <select class="form-control" id="pp-duration">
+                  <option value="2–4 weeks">2–4 weeks</option>
+                  <option value="4–6 weeks" selected>4–6 weeks</option>
+                  <option value="6–8 weeks">6–8 weeks</option>
+                  <option value="3+ months">3+ months</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Submit for approval →</button>
+              <div style="text-align: center; font-size: 11.5px; color: var(--text-subtle); margin-top: 10px;">
+                You can edit your project after publishing.
+              </div>
+            </div>
+          </aside>
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

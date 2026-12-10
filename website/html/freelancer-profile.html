@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelancer profile — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=mobile-login" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-ai">AI</span><span>FreelanceHub</span></a>
+      <nav id="nav-links" class="nav-links">
+        <a href="talent.html" class="nav-link active">Find talent</a>
+        <a href="projects.html" class="nav-link">Explore projects</a>
+        <a href="services.html" class="nav-link">AI services</a>
+        <a href="index.html#how-it-works" class="nav-link">How it works</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-link" style="font-weight: 600;">Log in</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: 48px;">
+    <nav class="breadcrumb">
+      <a href="talent.html">Find talent</a>
+      <span>/</span>
+      <a href="talent.html?category=Generative%20AI" id="crumb-cat">Generative AI</a>
+      <span>/</span>
+      <span id="crumb-name" style="color: var(--text-main); font-weight: 500;">Moshitha Sejan</span>
+    </nav>
+
+    <!-- Header Profile Card -->
+    <section class="profile-header-card">
+      <div class="profile-identity">
+        <div style="display:flex; flex-direction:column; align-items:center; gap:8px;">
+          <img class="avatar avatar-lg" id="prof-avatar" data-avatar="sarah" alt="Sarah Chen" />
+          <input type="file" id="avatar-upload-input" accept="image/*" hidden />
+          <button type="button" id="change-avatar-btn" class="btn btn-outline btn-sm" style="font-size:11.5px; padding:4px 10px;">Change photo</button>
+        </div>
+        <div>
+          <div class="profile-title-row">
+            <h1 id="prof-name">Moshitha Sejan</h1>
+            <span class="badge badge-green" id="prof-badge">Top rated</span>
+          </div>
+          <div id="prof-role" style="font-size: 14.5px; color: var(--text-body); margin-bottom: 4px;">
+            Generative AI &amp; LLM Engineer
+          </div>
+          <div id="prof-meta" style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px;">
+            San Francisco, US · English · UTC-08:00
+          </div>
+          <div style="font-size: 13px; font-weight: 600;">
+            <span style="color: #f59e0b;">★</span> <span id="prof-rating">4.9</span>
+            <span style="font-weight: 400; color: var(--text-muted);" id="prof-reviews">(48 reviews)</span>
+            <span style="margin: 0 8px; color: var(--text-subtle);">•</span>
+            <span id="prof-success">100% job success</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-cta-col">
+        <div class="profile-rate-big">$<span id="prof-rate" style="font-size: 26px; font-weight: 700; color: var(--text-main);">95</span> <span>/ hour</span></div>
+        <button class="btn btn-primary" data-modal-open="invite-modal">Invite to project</button>
+        <button class="btn btn-outline" data-modal-open="message-modal">Send a message</button>
+      </div>
+    </section>
+
+    <div class="detail-2col">
+      <!-- Left Main Card -->
+      <section class="panel-card">
+        <div class="tabs-nav" id="profile-tabs">
+          <button class="tab-btn active" data-tab="overview">Overview</button>
+          <button class="tab-btn" data-tab="portfolio">Portfolio</button>
+          <button class="tab-btn" data-tab="reviews" id="tab-reviews-btn">Reviews (48)</button>
+        </div>
+
+        <div id="tab-overview" class="tab-panel">
+          <h2 style="font-size: 19px; margin: 0 0 12px;">From promising prototype to production-ready AI.</h2>
+          <p style="color: var(--text-body); line-height: 1.65; margin: 0 0 14px;" id="prof-bio-1">
+            I help ambitious teams build language model applications that work in the real world. Over the past 6 years, I've shipped AI products for SaaS, healthcare and financial services teams, from knowledge assistants to intelligent workflows.
+          </p>
+          <p style="color: var(--text-body); line-height: 1.65; margin: 0 0 28px;">
+            My focus is simple: reliable systems, thoughtful evaluation and clear handovers. If you're looking for a partner who thinks beyond the demo, let's talk.
+          </p>
+
+          <h3 style="font-size: 15.5px; font-weight: 700; margin: 0;">Selected work</h3>
+          <div class="selected-work-grid">
+            <div class="work-card">
+              <div class="work-preview lavender">
+                <strong>Ask your knowledge base</strong>
+                <span>How do I integrate the API?</span>
+              </div>
+              <strong style="display: block; font-size: 14px; margin-bottom: 3px;">Enterprise knowledge assistant</strong>
+              <span style="font-size: 12px; color: var(--text-muted);">RAG · OpenAI · 42% fewer support tickets</span>
+            </div>
+
+            <div class="work-card">
+              <div class="work-preview ice">
+                <strong style="font-size: 22px;">18.4k</strong>
+                <span>customer insights, connected</span>
+              </div>
+              <strong style="display: block; font-size: 14px; margin-bottom: 3px;">Customer insights engine</strong>
+              <span style="font-size: 12px; color: var(--text-muted);">NLP · Python · 3× faster analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-portfolio" class="tab-panel" style="display: none;">
+          <h3 style="font-size: 16px; margin: 0 0 14px;">Delivered AI architectures</h3>
+          <div class="selected-work-grid">
+            <div class="work-card">
+              <div class="work-preview lavender">
+                <strong>Multi-tenant RAG API</strong>
+                <span>Hybrid BM25 + Pinecone vector retrieval</span>
+              </div>
+              <strong style="display: block; font-size: 14px; margin-bottom: 3px;">SaaS Support Copilot</strong>
+              <span style="font-size: 12px; color: var(--text-muted);">99.4% citation accuracy · FastAPI</span>
+            </div>
+            <div class="work-card">
+              <div class="work-preview ice">
+                <strong>Evaluation Harness</strong>
+                <span>Automated hallucination &amp; latency benchmark</span>
+              </div>
+              <strong style="display: block; font-size: 14px; margin-bottom: 3px;">FinTech Compliance Guard</strong>
+              <span style="font-size: 12px; color: var(--text-muted);">LangSmith · Python · Pytest</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-reviews" class="tab-panel" style="display: none;">
+          <div id="reviews-container" style="display: flex; flex-direction: column; gap: 16px;"></div>
+        </div>
+      </section>
+
+      <!-- Right Sidebar -->
+      <aside style="display: flex; flex-direction: column; gap: 18px;">
+        <div class="panel-card">
+          <h3 style="font-size: 15px; font-weight: 700; margin: 0 0 16px;">At a glance</h3>
+          <div class="glance-row"><strong id="glance-earned">$80k+</strong><span>Total earned</span></div>
+          <div class="glance-row"><strong id="glance-delivered">52</strong><span>Projects delivered</span></div>
+          <div class="glance-row" style="margin-bottom: 20px;"><strong id="glance-exp">6+ years</strong><span>AI experience</span></div>
+
+          <div style="border-top: 1px solid var(--border-light); padding-top: 18px; margin-bottom: 18px;">
+            <h3 style="font-size: 14.5px; font-weight: 700; margin: 0 0 12px;">AI skills</h3>
+            <div class="tags-row" id="prof-skills">
+              <span class="skill-tag skill-tag-blue">OpenAI</span>
+              <span class="skill-tag skill-tag-blue">LangChain</span>
+              <span class="skill-tag skill-tag-blue">Python</span>
+              <span class="skill-tag skill-tag-blue">RAG</span>
+              <span class="skill-tag skill-tag-blue">Pinecone</span>
+              <span class="skill-tag skill-tag-blue">MLOps</span>
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-light); padding-top: 18px;">
+            <h3 style="font-size: 14.5px; font-weight: 700; margin: 0 0 12px;">Verified credentials</h3>
+            <ul class="cred-list">
+              <li>✓ Identity verified</li>
+              <li>✓ AWS Certified ML – Specialty</li>
+              <li>✓ Available 20+ hours / week</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Invite Modal -->
+  <div class="modal-backdrop" id="invite-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Invite to project</h3>
+        <button class="modal-close" data-modal-close>×</button>
+      </div>
+      <form id="invite-form">
+        <div class="form-group">
+          <label class="form-label">Select your project</label>
+          <select class="form-control">
+            <option>AI customer support agent ($5,000–$8,000)</option>
+            <option>Predictive analytics pipeline ($3,000–$5,000)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Personal note</label>
+          <textarea class="form-control" rows="3" placeholder="Share context about your timeline and goals..."></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn btn-outline btn-sm" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Send invitation</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Message Modal -->
+  <div class="modal-backdrop" id="message-modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Send a message</h3>
+        <button class="modal-close" data-modal-close>×</button>
+      </div>
+      <form id="direct-msg-form">
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4" required placeholder="Hi Sarah, we'd love to discuss our upcoming AI project..."></textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:10px;">
+          <button type="button" class="btn btn-outline btn-sm" data-modal-close>Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Send message</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js?v=talent-photos"></script>
+</body>
+</html>

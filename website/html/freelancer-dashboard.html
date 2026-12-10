@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelancer workspace — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <div class="workspace-shell">
+    <!-- Left Dark Navy Sidebar -->
+    <aside class="sidebar" id="workspace-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-ai-light">AI</span>
+          <span style="color: #ffffff;">FreelanceHub</span>
+        </a>
+      </div>
+
+      <div class="switcher-menu-wrap">
+        <button type="button" class="workspace-switcher" data-switcher-toggle>
+          <span>Freelancer workspace</span>
+          <span>⌄</span>
+        </button>
+        <div class="switcher-dropdown">
+          <a href="freelancer-dashboard.html" class="active">Freelancer workspace</a>
+          <a href="client-dashboard.html">Client workspace</a>
+          <a href="admin-reports.html">Admin &amp; Analytics</a>
+        </div>
+      </div>
+
+      <div class="sidebar-section-label">WORKSPACE</div>
+      <nav class="sidebar-nav">
+        <a href="freelancer-dashboard.html" class="sidebar-link active">
+          <span class="sidebar-link-left"><span>⊞</span><span>Overview</span></span>
+        </a>
+        <a href="projects.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💼</span><span>Projects</span></span>
+        </a>
+        <a href="freelancer-proposals.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>📄</span><span>Proposals</span></span>
+        </a>
+        <a href="services.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>◫</span><span>Services</span></span>
+        </a>
+        <a href="messages.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💬</span><span>Messages</span></span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a href="payments.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💳</span><span>Payments</span></span>
+        </a>
+        <a href="freelancer-profile.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>👤</span><span>Profile</span></span>
+        </a>
+      </nav>
+
+      <div class="sidebar-help-box">
+        <p>A little help goes a long way.</p>
+        <a href="index.html#how-it-works">Visit the help center ↗</a>
+      </div>
+
+      <a href="freelancer-profile.html" class="sidebar-user">
+        <img class="avatar avatar-sm" data-avatar="sarah" alt="Sarah Chen" />
+        <div>
+          <strong>Sarah Chen</strong>
+          <span>Freelancer</span>
+        </div>
+      </a>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="workspace-main">
+      <header class="workspace-topbar">
+        <div style="display:flex; align-items:center; gap:12px; flex:1;">
+          <button id="sidebar-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+          <div class="topbar-search">
+            <span>🔍</span>
+            <input type="text" placeholder="Search projects, people or messages" />
+            <span class="kbd-hint">⌘ K</span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <a href="index.html#how-it-works" style="font-size: 13px; color: var(--text-muted);">Help center</a>
+          <button type="button" class="btn-ghost" style="border:none; cursor:pointer; font-size:16px;" onclick="AIHubUI.showToast('You have 3 unread messages from Layers & Catalog.')">🔔</button>
+          <a href="freelancer-profile.html" style="display:flex; align-items:center; gap:6px;">
+            <img class="avatar avatar-sm" data-avatar="sarah" alt="Sarah Chen" />
+            <span style="color: var(--text-muted); font-size:12px;">⌄</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <div class="workspace-header">
+          <div>
+            <h1>Good morning, Sarah</h1>
+            <p>Here's what's happening with your freelance business today.</p>
+          </div>
+          <a href="projects.html" class="btn btn-primary">Explore projects →</a>
+        </div>
+
+        <!-- 4 KPI Cards -->
+        <section class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Total earnings</div>
+            <div class="kpi-value">$84,250</div>
+            <div class="kpi-delta positive">↑ 12.8% vs. last month</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Active projects</div>
+            <div class="kpi-value">04</div>
+            <div class="kpi-delta">2 milestones due this week</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Proposals sent</div>
+            <div class="kpi-value" id="kpi-proposals-sent">18</div>
+            <div class="kpi-delta positive">↑ 6 new this month</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Success score</div>
+            <div class="kpi-value">100%</div>
+            <div class="kpi-delta">Based on 52 completed jobs</div>
+          </div>
+        </section>
+
+        <!-- Middle Chart + Up Next -->
+        <section class="dashboard-split">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>Earnings overview</h2>
+                <p>A strong finish to the month. Keep it going.</p>
+              </div>
+              <select class="sort-select" id="earnings-range">
+                <option value="6m">Last 6 months</option>
+                <option value="12m">Last 12 months</option>
+              </select>
+            </div>
+            <div class="chart-box" id="earnings-chart"></div>
+          </div>
+
+          <div class="panel-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div class="panel-head" style="margin-bottom: 10px;">
+                <h2>Up next</h2>
+              </div>
+              <span class="badge badge-amber" style="margin-bottom: 12px;">Due in 2 days</span>
+              <h3 style="font-size: 16.5px; margin: 0 0 6px;">RAG pipeline &amp; evaluation</h3>
+              <div style="font-size: 13px; color: var(--text-body); margin-bottom: 2px;">AI customer support agent</div>
+              <div style="font-size: 12.5px; color: var(--text-muted);">Layers · Milestone 2 of 3</div>
+            </div>
+
+            <div>
+              <div class="up-next-price">$2,500</div>
+              <a href="project-details.html?id=proj-1" class="btn btn-primary btn-block">Open workspace →</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom Active Projects + Recent Activity -->
+        <section class="dashboard-split">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h2>Active projects</h2>
+              <a href="projects.html" class="section-link">View all →</a>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Project / Client</th>
+                    <th>Status</th>
+                    <th>Progress</th>
+                    <th>Due Date</th>
+                  </tr>
+                </thead>
+                <tbody id="fl-active-projects"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-head">
+              <h2>Recent activity</h2>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item">
+                <span class="activity-dot blue"></span>
+                <div>
+                  <strong>Milestone payment received</strong>
+                  <span>+$1,500 · Layers · 12 minutes ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <span class="activity-dot cyan"></span>
+                <div>
+                  <strong>Emily sent you a message</strong>
+                  <span>AI customer support agent · 1h ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <span class="activity-dot cyan"></span>
+                <div>
+                  <strong>Your proposal was shortlisted</strong>
+                  <span>Multi-agent research assistant · 3h ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

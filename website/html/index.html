@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI FreelanceHub — The Specialist Marketplace for AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=mobile-login" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+  <link rel="stylesheet" href="../assets/css/featured-specialists.css?v=both-sections" />
+  <link rel="stylesheet" href="../assets/css/testimonials.css?v=photos" />
+</head>
+<body>
+  <!-- Public Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-ai">AI</span>
+        <span>FreelanceHub</span>
+      </a>
+
+      <nav id="nav-links" class="nav-links">
+        <a href="talent.html" class="nav-link">Find talent</a>
+        <a href="projects.html" class="nav-link">Explore projects</a>
+        <a href="services.html" class="nav-link">AI services</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-link" style="font-weight: 600;">Log in</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">THE SPECIALIST MARKETPLACE FOR AI</span>
+        <h1 class="hero-title">Big AI ideas.<br />Exceptional talent.</h1>
+        <p class="hero-subtitle">
+          From your first prototype to production-ready AI. Connect with independent experts who turn ambitious ideas into real impact.
+        </p>
+
+        <form id="hero-search-form" class="hero-search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="hero-search-input" type="text" placeholder='Try "AI chatbot" or "Machine learning engineer"' />
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+        </form>
+
+        <div class="hero-popular">
+          <span>Popular:</span>
+          <a href="projects.html?category=Generative%20AI" class="hero-pill">Generative AI</a>
+          <a href="projects.html?category=Machine%20learning" class="hero-pill">Machine learning</a>
+          <a href="projects.html?q=agent" class="hero-pill">AI agents</a>
+        </div>
+      </div>
+
+      <div class="hero-preview-wrap">
+        <div class="hero-preview-card">
+          <div class="hero-preview-eyebrow">YOUR NEXT BIG THING STARTS HERE</div>
+          <h3>A better match. By design.</h3>
+
+          <a href="project-details.html?id=proj-1" class="hero-brief-box">
+            <div class="hero-brief-icon">✦</div>
+            <div>
+              <strong>Build a customer support AI agent</strong>
+              <span>Generative AI · $5,000–$8,000</span>
+            </div>
+          </a>
+
+          <div class="hero-match-heading">
+            <div class="hero-match-label">Featured specialists</div>
+            <a href="talent.html">Browse talent <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-match-grid">
+            <a href="freelancer-profile.html?id=fl-1" class="hero-mini-card">
+              <img class="avatar" data-avatar="sarah" alt="Sarah Chen" />
+              <div class="hero-mini-copy">
+                <strong>Moshitha Sejan</strong>
+                <span class="role">LLM Engineer</span>
+                <span class="meta">★ 4.9 · Top rated</span>
+              </div>
+            </a>
+            <a href="freelancer-profile.html?id=fl-2" class="hero-mini-card">
+              <img class="avatar" data-avatar="marcus" alt="Marcus Cole" />
+              <div class="hero-mini-copy">
+                <strong>Pasindu Nimsara</strong>
+                <span class="role">ML Specialist</span>
+                <span class="meta">★ 4.9 · Top rated</span>
+              </div>
+            </a>
+            <a href="freelancer-profile.html?id=fl-3" class="hero-mini-card">
+              <img class="avatar" data-avatar="yuki" alt="Yuki Tanaka" />
+              <div class="hero-mini-copy">
+                <strong>Sadew Nishedya</strong>
+                <span class="role">AI Product Expert</span>
+                <span class="meta">★ 4.9 · Top rated</span>
+              </div>
+            </a>
+            <a class="hero-mini-card" hidden>
+              <img class="avatar" alt="" />
+              <div class="hero-mini-copy">
+                <strong></strong>
+                <span class="role"></span>
+                <span class="meta"></span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-vetted-pill">
+          <span style="color: #16a34a;">✓</span> Vetted expertise. Real results.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Logos -->
+  <section class="logos-strip">
+    <div class="container">
+      <div class="logos-strip-label">BUILT FOR TEAMS THINKING AHEAD</div>
+      <div class="logos-row">
+        <span class="logo-item">Layers</span>
+        <span class="logo-item">Quotient</span>
+        <span class="logo-item">Sisyphus</span>
+        <span class="logo-item">Circooles</span>
+        <span class="logo-item">Catalog</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Expertise for every AI ambition</h2>
+          <p>Discover specialists who speak your language</p>
+        </div>
+        <a href="talent.html" class="section-link">Explore all categories →</a>
+      </div>
+
+      <div class="categories-grid">
+        <a href="talent.html?category=Generative%20AI" class="category-card">
+          <div class="category-icon" style="background: #dcfce7; color: #15803d;">✦</div>
+          <h3>Generative AI</h3>
+          <span>240+ specialists</span>
+        </a>
+        <a href="talent.html?category=Machine%20learning" class="category-card">
+          <div class="category-icon" style="background: #e0f2fe; color: #0369a1;">⌘</div>
+          <h3>Machine learning</h3>
+          <span>380+ specialists</span>
+        </a>
+        <a href="talent.html?category=Computer%20vision" class="category-card">
+          <div class="category-icon" style="background: #dbeafe; color: #1d4ed8;">◎</div>
+          <h3>Computer vision</h3>
+          <span>180+ specialists</span>
+        </a>
+        <a href="talent.html?category=Data%20science" class="category-card">
+          <div class="category-icon" style="background: #eff6ff; color: #2563eb;">↗</div>
+          <h3>Data science</h3>
+          <span>420+ specialists</span>
+        </a>
+        <a href="talent.html?category=NLP%20%26%20language" class="category-card">
+          <div class="category-icon" style="background: #f3e8ff; color: #7e22ce;">◫</div>
+          <h3>NLP &amp; language</h3>
+          <span>210+ specialists</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Freelancers -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Meet your next unfair advantage</h2>
+          <p>Exceptional AI specialists. Ready for your next challenge.</p>
+        </div>
+        <a href="talent.html" class="section-link">Browse talent →</a>
+      </div>
+
+      <div class="home-specialist-grid">
+        <a class="specialist-card" hidden>
+          <div class="specialist-top">
+            <img class="avatar avatar-md" alt="" />
+            <div>
+              <h3></h3>
+              <div class="specialist-rating"></div>
+            </div>
+          </div>
+          <p class="specialist-role"></p>
+          <p class="specialist-skills"></p>
+          <div class="specialist-bottom">
+            <span class="badge badge-green"></span>
+            <span class="price-rate"></span>
+          </div>
+        </a>
+
+        <a class="specialist-card" hidden>
+          <div class="specialist-top">
+            <img class="avatar avatar-md" alt="" />
+            <div>
+              <h3></h3>
+              <div class="specialist-rating"></div>
+            </div>
+          </div>
+          <p class="specialist-role"></p>
+          <p class="specialist-skills"></p>
+          <div class="specialist-bottom">
+            <span class="badge badge-green"></span>
+            <span class="price-rate"></span>
+          </div>
+        </a>
+
+        <a class="specialist-card" hidden>
+          <div class="specialist-top">
+            <img class="avatar avatar-md" alt="" />
+            <div>
+              <h3></h3>
+              <div class="specialist-rating"></div>
+            </div>
+          </div>
+          <p class="specialist-role"></p>
+          <p class="specialist-skills"></p>
+          <div class="specialist-bottom">
+            <span class="badge badge-green"></span>
+            <span class="price-rate"></span>
+          </div>
+        </a>
+
+        <a class="specialist-card" hidden>
+          <div class="specialist-top">
+            <img class="avatar avatar-md" alt="" />
+            <div>
+              <h3></h3>
+              <div class="specialist-rating"></div>
+            </div>
+          </div>
+          <p class="specialist-role"></p>
+          <p class="specialist-skills"></p>
+          <div class="specialist-bottom">
+            <span class="badge badge-green"></span>
+            <span class="price-rate"></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meaningful Projects -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Meaningful projects. Real possibilities.</h2>
+          <p>Put your expertise to work on what's next.</p>
+        </div>
+        <a href="projects.html" class="section-link">Explore projects →</a>
+      </div>
+
+      <div class="grid-3">
+        <a href="project-details.html?id=proj-1" class="project-home-card">
+          <div>
+            <span class="badge badge-blue">Generative AI</span>
+            <h3>AI customer support agent</h3>
+            <p>Build a RAG-powered support agent for a growing SaaS team</p>
+          </div>
+          <div class="project-home-foot">
+            <strong>$5,000–$8,000</strong>
+            <span style="font-size: 12px; color: var(--text-muted);">Fixed price →</span>
+          </div>
+        </a>
+
+        <a href="project-details.html?id=proj-4" class="project-home-card">
+          <div>
+            <span class="badge badge-blue">Machine learning</span>
+            <h3>Predictive analytics pipeline</h3>
+            <p>Turn customer signals into actionable retention insights.</p>
+          </div>
+          <div class="project-home-foot">
+            <strong>$3,000–$5,000</strong>
+            <span style="font-size: 12px; color: var(--text-muted);">Fixed price →</span>
+          </div>
+        </a>
+
+        <a href="project-details.html?id=proj-5" class="project-home-card">
+          <div>
+            <span class="badge badge-blue">Computer vision</span>
+            <h3>Computer vision for retail</h3>
+            <p>Create a reliable product detection model for store shelves.</p>
+          </div>
+          <div class="project-home-foot">
+            <strong>$6,000–$10,000</strong>
+            <span style="font-size: 12px; color: var(--text-muted);">Fixed price →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>From idea to impact. In three steps.</h2>
+        </div>
+      </div>
+
+      <div class="steps-3-grid">
+        <div class="step-item">
+          <div class="step-num-box">01</div>
+          <h3>Tell us what you're building</h3>
+          <p>Post a brief or explore curated AI services. The right expertise starts with a clear idea.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num-box">02</div>
+          <h3>Find your perfect collaborator</h3>
+          <p>Compare proven specialists, review proposals and choose the right partner for your vision.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num-box">03</div>
+          <h3>Create something exceptional</h3>
+          <p>Collaborate in one workspace, track milestones and release payments with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Banner -->
+  <section class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <strong>12,000+</strong>
+        <span>AI specialists</span>
+      </div>
+      <div class="stat-item">
+        <strong>3,500+</strong>
+        <span>Projects delivered</span>
+      </div>
+      <div class="stat-item">
+        <strong>98%</strong>
+        <span>Client satisfaction</span>
+      </div>
+      <div class="stat-item">
+        <strong>80+</strong>
+        <span>Countries connected</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote>
+        “We went from an idea to a production-ready AI agent in six weeks. The quality of talent made all the difference.”
+      </blockquote>
+      <div class="quote-author">
+        <img class="testimonial-photo" src="../assets/img/testimonial-emily.jpg" alt="" width="52" height="52" />
+        <div>
+          <strong>Emily Park</strong>
+          <span>Head of Product, Layers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>Your next breakthrough starts with a connection.</h2>
+        <p>Find your people. Build the future of AI.</p>
+      </div>
+      <a href="talent.html" class="btn btn-primary btn-lg">Find an AI expert →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom: 6px;">
+            <span class="brand-ai">AI</span>
+            <span>FreelanceHub</span>
+          </a>
+          <div style="font-size: 13px; color: var(--text-muted);">The specialist marketplace for a smarter future.</div>
+        </div>
+        <div class="footer-links">
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="client-dashboard.html">Client workspace</a>
+          <a href="admin-reports.html">Platform analytics</a>
+          <a href="#how-it-works">About</a>
+          <a href="services.html">AI services</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 AI FreelanceHub. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script>
+    document.getElementById("hero-search-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const q = document.getElementById("hero-search-input").value.trim();
+      window.location.href = q ? `projects.html?q=${encodeURIComponent(q)}` : "projects.html";
+    });
+  </script>
+  <script src="../assets/js/live.js?v=featured-both-sections"></script>
+</body>
+</html>

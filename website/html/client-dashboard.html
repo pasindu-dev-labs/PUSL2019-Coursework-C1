@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client workspace — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css">
+</head>
+<body>
+  <div class="workspace-shell">
+    <aside class="sidebar" id="workspace-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-ai-light">AI</span>
+          <span style="color: #ffffff;">FreelanceHub</span>
+        </a>
+      </div>
+
+      <div class="switcher-menu-wrap">
+        <button type="button" class="workspace-switcher" data-switcher-toggle>
+          <span>Client workspace</span>
+          <span>⌄</span>
+        </button>
+        <div class="switcher-dropdown">
+          <a href="client-dashboard.html" class="active">Client workspace</a>
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="admin-reports.html">Admin &amp; Analytics</a>
+        </div>
+      </div>
+
+      <div class="sidebar-section-label">WORKSPACE</div>
+      <nav class="sidebar-nav">
+        <a href="client-dashboard.html" class="sidebar-link active">
+          <span class="sidebar-link-left"><span>⊞</span><span>Overview</span></span>
+        </a>
+        <a href="post-project.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💼</span><span>Projects</span></span>
+        </a>
+        <a href="#" class="sidebar-link" data-modal-open="review-proposals-modal">
+          <span class="sidebar-link-left"><span>📄</span><span>Proposals</span></span>
+        </a>
+        <a href="messages.html?role=client" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💬</span><span>Messages</span></span>
+          <span class="sidebar-count">3</span>
+        </a>
+        <a href="payments.html?role=client" class="sidebar-link">
+          <span class="sidebar-link-left"><span>💳</span><span>Payments</span></span>
+        </a>
+        <a href="talent.html" class="sidebar-link">
+          <span class="sidebar-link-left"><span>⚙</span><span>Find talent</span></span>
+        </a>
+      </nav>
+
+      <div class="sidebar-help-box">
+        <p>A little help goes a long way.</p>
+        <a href="index.html#how-it-works">Visit the help center ↗</a>
+      </div>
+
+      <div class="sidebar-user">
+        <img class="avatar avatar-sm" data-avatar="emily" alt="Emily Park" />
+        <div>
+          <strong>Emily Park</strong>
+          <span>Client</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace-main">
+      <header class="workspace-topbar">
+        <div style="display:flex; align-items:center; gap:12px; flex:1;">
+          <button id="sidebar-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+          <div class="topbar-search">
+            <span>🔍</span>
+            <input type="text" placeholder="Search projects, people or messages" />
+            <span class="kbd-hint">⌘ K</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <a href="index.html#how-it-works" style="font-size: 13px; color: var(--text-muted);">Help center</a>
+          <button type="button" class="btn-ghost" style="border:none; cursor:pointer; font-size:16px;" onclick="AIHubUI.showToast('8 new proposals received for AI customer support agent.')">🔔</button>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <img class="avatar avatar-sm" data-avatar="emily" alt="Emily Park" />
+            <span style="color: var(--text-muted); font-size:12px;">⌄</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <div class="workspace-header">
+          <div>
+            <h1>Let's build something great, Emily</h1>
+            <p>Your AI projects, people and progress — all in one place.</p>
+          </div>
+          <a href="post-project.html" class="btn btn-primary">+ Post a project</a>
+        </div>
+
+        <section class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Active projects</div>
+            <div class="kpi-value">04</div>
+            <div class="kpi-delta positive">2 milestones due this week</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">New proposals</div>
+            <div class="kpi-value">28</div>
+            <div class="kpi-delta">↑ 8 new since yesterday</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Total investment</div>
+            <div class="kpi-value">$24,850</div>
+            <div class="kpi-delta positive">Across 12 projects</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Talent hired</div>
+            <div class="kpi-value">09</div>
+            <div class="kpi-delta">3 currently collaborating</div>
+          </div>
+        </section>
+
+        <section class="dashboard-split">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>Project spending</h2>
+                <p>Your investment in AI, month by month</p>
+              </div>
+              <select class="sort-select" id="spending-range">
+                <option value="6m">Last 6 months</option>
+                <option value="12m">Last 12 months</option>
+              </select>
+            </div>
+            <div class="chart-box" id="spending-chart"></div>
+          </div>
+
+          <div class="panel-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+              <div class="panel-head" style="margin-bottom: 12px;">
+                <h2>Hiring snapshot</h2>
+              </div>
+              <span class="badge badge-blue" style="margin-bottom: 14px;">28 proposals</span>
+              <h3 style="font-size: 18px; line-height: 1.3; margin: 0 0 10px;">Your next AI collaborator is waiting.</h3>
+              <p style="font-size: 13px; color: var(--text-muted); line-height: 1.55; margin: 0;">
+                Review new proposals for your customer support agent and build your shortlist.
+              </p>
+            </div>
+            <button class="btn btn-primary btn-block" style="margin-top: 20px;" data-modal-open="review-proposals-modal">
+              Review proposals →
+            </button>
+          </div>
+        </section>
+
+        <section class="dashboard-split">
+          <div class="panel-card">
+            <div class="panel-head">
+              <h2>Your active projects</h2>
+              <a href="projects.html" class="section-link">View all →</a>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Project / Client</th>
+                    <th>Status</th>
+                    <th>Progress</th>
+                    <th>Due Date</th>
+                  </tr>
+                </thead>
+                <tbody id="client-active-projects"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-head">
+              <h2>Recent activity</h2>
+            </div>
+            <div class="activity-list">
+              <div class="activity-item">
+                <span class="activity-dot blue"></span>
+                <div>
+                  <strong>Sarah submitted a milestone</strong>
+                  <span>AI customer support agent · 12m ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <span class="activity-dot cyan"></span>
+                <div>
+                  <strong>8 new proposals received</strong>
+                  <span>Customer support agent · 1h ago</span>
+                </div>
+              </div>
+              <div class="activity-item">
+                <span class="activity-dot cyan"></span>
+                <div>
+                  <strong>Payment released: $1,500</strong>
+                  <span>Intelligent document search · 3h ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Review Proposals Modal -->
+  <div class="modal-backdrop" id="review-proposals-modal">
+    <div class="modal-box" style="max-width: 620px;">
+      <div class="modal-head">
+        <h3>Proposals for AI customer support agent</h3>
+        <button class="modal-close" data-modal-close>×</button>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;">
+        <div style="border:1px solid var(--border); border-radius:10px; padding:14px; display:flex; justify-content:space-between; align-items:center; gap:12px;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <img class="avatar avatar-sm" data-avatar="sarah" alt="Sarah Chen" />
+            <div>
+              <strong>Sarah Chen</strong> <span class="badge badge-green">★ 4.9</span>
+              <div style="font-size:12px; color:var(--text-muted);">Bid: $6,000 · 4–6 weeks · RAG &amp; LangChain specialist</div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-sm" onclick="AIHubUI.showToast('Sarah Chen shortlisted & assigned!'); document.getElementById('review-proposals-modal').classList.remove('open');">Select &amp; Hire</button>
+        </div>
+
+        <div style="border:1px solid var(--border); border-radius:10px; padding:14px; display:flex; justify-content:space-between; align-items:center; gap:12px;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <img class="avatar avatar-sm" data-avatar="marcus" alt="Marcus Cole" />
+            <div>
+              <strong>Marcus Cole</strong> <span class="badge badge-green">★ 4.9</span>
+              <div style="font-size:12px; color:var(--text-muted);">Bid: $6,800 · 5 weeks · MLOps &amp; Guardrails</div>
+            </div>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="AIHubUI.showToast('Marcus Cole added to shortlist.');">Shortlist</button>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <button class="btn btn-outline btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>

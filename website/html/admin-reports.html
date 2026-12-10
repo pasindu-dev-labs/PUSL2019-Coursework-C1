@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin &amp; Analytics — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css">
+</head>
+<body>
+  <div class="workspace-shell">
+    <aside class="sidebar" id="workspace-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-logo"><span class="brand-ai-light">AI</span><span style="color:#fff;">FreelanceHub</span></a>
+      </div>
+      <div class="switcher-menu-wrap">
+        <button type="button" class="workspace-switcher" data-switcher-toggle>
+          <span>Admin &amp; Analytics</span><span>⌄</span>
+        </button>
+        <div class="switcher-dropdown">
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="client-dashboard.html">Client workspace</a>
+          <a href="admin-reports.html" class="active">Admin &amp; Analytics</a>
+        </div>
+      </div>
+      <div class="sidebar-section-label">GOVERNANCE &amp; REPORTS</div>
+      <nav class="sidebar-nav">
+        <a href="admin-reports.html" class="sidebar-link active"><span class="sidebar-link-left"><span>📊</span><span>Executive reports</span></span></a>
+        <a href="talent.html" class="sidebar-link"><span class="sidebar-link-left"><span>👥</span><span>Freelancers</span></span></a>
+        <a href="projects.html" class="sidebar-link"><span class="sidebar-link-left"><span>💼</span><span>All projects</span></span></a>
+        <a href="services.html" class="sidebar-link"><span class="sidebar-link-left"><span>◫</span><span>AI skills &amp; services</span></span></a>
+        <a href="payments.html" class="sidebar-link"><span class="sidebar-link-left"><span>💳</span><span>Revenue &amp; escrow</span></span></a>
+      </nav>
+      <div class="sidebar-help-box">
+        <p>PUSL2019 Management View</p>
+        <a href="index.html">Back to public marketplace ↗</a>
+      </div>
+      <div class="sidebar-user">
+        <img class="avatar avatar-sm" data-avatar="priya" alt="Admin Staff" />
+        <div><strong>Platform Admin</strong><span>Staff &amp; Analytics</span></div>
+      </div>
+    </aside>
+
+    <div class="workspace-main">
+      <header class="workspace-topbar">
+        <div style="display:flex; align-items:center; gap:12px; flex:1;">
+          <button id="sidebar-toggle" class="nav-toggle">☰</button>
+          <div class="topbar-search"><span>🔍</span><input type="text" placeholder="Search users, skill categories or disputes..." /></div>
+        </div>
+        <div class="topbar-right">
+          <button class="btn btn-primary btn-sm" onclick="AIHubUI.showToast('Platform Revenue & Project Summary Report generated.')">Generate report</button>
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <div class="workspace-header">
+          <div>
+            <h1>Platform management &amp; analytics</h1>
+            <p>Monitor AI skill categories, active projects, revenue trends and dispute resolution.</p>
+          </div>
+        </div>
+
+        <section class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-label">Platform revenue (6m)</div><div class="kpi-value">$412,800</div><div class="kpi-delta positive">↑ 18.4% growth</div></div>
+          <div class="kpi-card"><div class="kpi-label">Active freelancers</div><div class="kpi-value">12,420</div><div class="kpi-delta">98% verification rate</div></div>
+          <div class="kpi-card"><div class="kpi-label">Active clients</div><div class="kpi-value">1,840</div><div class="kpi-delta positive">3,500+ projects delivered</div></div>
+          <div class="kpi-card"><div class="kpi-label">Open disputes</div><div class="kpi-value">02</div><div class="kpi-delta">Avg resolution &lt; 24h</div></div>
+        </section>
+
+        <section class="dashboard-split">
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>Platform revenue trend</h2>
+                <p>Aggregated milestone volume across AI categories</p>
+              </div>
+            </div>
+            <div class="chart-box" id="admin-revenue-chart"></div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-head">
+              <div>
+                <h2>AI skill categories</h2>
+                <p>Manage platform taxonomy</p>
+              </div>
+            </div>
+            <div id="admin-skills-list" style="display:flex; flex-direction:column; gap:10px; margin-bottom:14px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; background:#f8fafc; border-radius:8px;">
+                <span style="font-weight:600;">Generative AI &amp; LLMs</span><span class="badge badge-green">Active</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; background:#f8fafc; border-radius:8px;">
+                <span style="font-weight:600;">Machine Learning &amp; MLOps</span><span class="badge badge-green">Active</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; background:#f8fafc; border-radius:8px;">
+                <span style="font-weight:600;">Computer Vision</span><span class="badge badge-green">Active</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 10px; background:#f8fafc; border-radius:8px;">
+                <span style="font-weight:600;">NLP &amp; Data Analytics</span><span class="badge badge-green">Active</span>
+              </div>
+            </div>
+            <form id="add-cat-form" style="display:flex; gap:8px;">
+              <input type="text" id="new-cat-name" class="form-control" placeholder="Add new AI category..." required />
+              <button type="submit" class="btn btn-outline btn-sm">Add</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+
+  <script src="../assets/js/live.js?v=report-export"></script>
+</body>
+</html>

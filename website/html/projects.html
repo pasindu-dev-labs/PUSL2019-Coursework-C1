@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore projects — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css?v=mobile-login" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-ai">AI</span><span>FreelanceHub</span></a>
+      <nav id="nav-links" class="nav-links">
+        <a href="talent.html" class="nav-link">Find talent</a>
+        <a href="projects.html" class="nav-link active">Explore projects</a>
+        <a href="services.html" class="nav-link">AI services</a>
+        <a href="index.html#how-it-works" class="nav-link">How it works</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-link" style="font-weight: 600;">Log in</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">Get started</a>
+      </div>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Find your next AI challenge</h1>
+      <p>Meaningful work. Ambitious teams. Opportunities built around your expertise.</p>
+      <form id="project-search-form" class="banner-search-bar">
+        <div class="banner-search-input-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input id="project-search-input" type="text" placeholder="Search by project title, skill or keyword" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Search projects</button>
+      </form>
+    </div>
+  </section>
+
+  <main class="container catalog-layout">
+    <!-- Filters Sidebar -->
+    <aside class="filter-panel">
+      <div class="filter-header">
+        <h2>Filters</h2>
+        <button type="button" class="filter-reset" id="reset-filters">Reset all</button>
+      </div>
+
+      <div class="filter-group">
+        <h3>AI category</h3>
+        <div class="filter-options">
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="Generative AI" checked /> Generative AI</label>
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="Machine learning" /> Machine learning</label>
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="Computer vision" /> Computer vision</label>
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="NLP & language" /> NLP &amp; language</label>
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="Data science" /> Data science</label>
+          <label class="checkbox-label"><input type="checkbox" class="cat-filter" value="AI automation" /> AI automation</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Project budget</h3>
+        <div class="filter-options">
+          <label class="checkbox-label"><input type="checkbox" class="budget-filter" value="under-1k" /> Under $1,000</label>
+          <label class="checkbox-label"><input type="checkbox" class="budget-filter" value="1k-5k" /> $1,000–$5,000</label>
+          <label class="checkbox-label"><input type="checkbox" class="budget-filter" value="5k-10k" checked /> $5,000–$10,000</label>
+          <label class="checkbox-label"><input type="checkbox" class="budget-filter" value="10k+" /> $10,000+</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h3>Experience level</h3>
+        <div class="filter-options">
+          <label class="checkbox-label"><input type="checkbox" class="exp-filter" value="Expert" checked /> Expert</label>
+          <label class="checkbox-label"><input type="checkbox" class="exp-filter" value="Intermediate" /> Intermediate</label>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Results Column -->
+    <section>
+      <div class="results-toolbar">
+        <div class="results-count" id="projects-count">Loading…</div>
+        <select class="sort-select" id="projects-sort">
+          <option value="relevant">Most relevant</option>
+          <option value="newest">Newest first</option>
+          <option value="budget-high">Highest budget</option>
+        </select>
+      </div>
+
+      <div id="projects-list" class="results-list"></div>
+
+      <div class="pagination-bar">
+        <span id="showing-label"></span>
+        <div class="pagination-pills"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="brand-logo"><span class="brand-ai">AI</span><span>FreelanceHub</span></a>
+          <div style="font-size: 13px; color: var(--text-muted); margin-top: 6px;">The specialist marketplace for a smarter future.</div>
+        </div>
+        <div class="footer-links">
+          <a href="talent.html">Find talent</a>
+          <a href="services.html">AI services</a>
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="client-dashboard.html">Client workspace</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 AI FreelanceHub. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js?v=completed-projects"></script>
+</body>
+</html>

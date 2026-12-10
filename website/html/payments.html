@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payments — AI FreelanceHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/live.css" />
+</head>
+<body>
+  <div class="workspace-shell">
+    <aside class="sidebar" id="workspace-sidebar">
+      <div class="sidebar-brand">
+        <a href="index.html" class="brand-logo"><span class="brand-ai-light">AI</span><span style="color:#fff;">FreelanceHub</span></a>
+      </div>
+      <div class="switcher-menu-wrap">
+        <button type="button" class="workspace-switcher" data-switcher-toggle>
+          <span id="ws-label">Freelancer workspace</span><span>⌄</span>
+        </button>
+        <div class="switcher-dropdown">
+          <a href="freelancer-dashboard.html">Freelancer workspace</a>
+          <a href="client-dashboard.html">Client workspace</a>
+          <a href="admin-reports.html">Admin &amp; Analytics</a>
+        </div>
+      </div>
+      <div class="sidebar-section-label">WORKSPACE</div>
+      <nav class="sidebar-nav">
+        <a href="freelancer-dashboard.html" class="sidebar-link" id="nav-overview"><span class="sidebar-link-left"><span>⊞</span><span>Overview</span></span></a>
+        <a href="projects.html" class="sidebar-link"><span class="sidebar-link-left"><span>💼</span><span>Projects</span></span></a>
+        <a href="freelancer-proposals.html" class="sidebar-link"><span class="sidebar-link-left"><span>📄</span><span>Proposals</span></span></a>
+        <a href="messages.html" class="sidebar-link"><span class="sidebar-link-left"><span>💬</span><span>Messages</span></span><span class="sidebar-count">3</span></a>
+        <a href="payments.html" class="sidebar-link active"><span class="sidebar-link-left"><span>💳</span><span>Payments</span></span></a>
+        <a href="freelancer-profile.html" class="sidebar-link"><span class="sidebar-link-left"><span>👤</span><span>Profile</span></span></a>
+      </nav>
+      <div class="sidebar-help-box">
+        <p>A little help goes a long way.</p>
+        <a href="index.html#how-it-works">Visit the help center ↗</a>
+      </div>
+      <div class="sidebar-user">
+        <img class="avatar avatar-sm" id="ws-avatar" data-avatar="sarah" alt="User" />
+        <div><strong id="ws-user">Sarah Chen</strong><span id="ws-role">Freelancer</span></div>
+      </div>
+    </aside>
+
+    <div class="workspace-main">
+      <header class="workspace-topbar">
+        <div style="display:flex; align-items:center; gap:12px; flex:1;">
+          <button id="sidebar-toggle" class="nav-toggle">☰</button>
+          <div class="topbar-search"><span>🔍</span><input type="text" placeholder="Search payments, milestones or invoices" /></div>
+        </div>
+        <div class="topbar-right">
+          <a href="index.html#how-it-works" style="font-size:13px; color:var(--text-muted);">Help center</a>
+          <img class="avatar avatar-sm" id="top-avatar" data-avatar="sarah" alt="User" />
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <div class="workspace-header">
+          <div>
+            <h1>Payments &amp; milestones</h1>
+            <p>Track protected milestone escrow, released payouts and outstanding balances.</p>
+          </div>
+          <button class="btn btn-outline" onclick="AIHubUI.showToast('Payment ledger CSV exported.')">Export statement</button>
+        </div>
+
+        <section class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-label">Total settled</div><div class="kpi-value">$84,250</div><div class="kpi-delta positive">All milestones verified</div></div>
+          <div class="kpi-card"><div class="kpi-label">In escrow</div><div class="kpi-value">$5,700</div><div class="kpi-delta">2 active milestones</div></div>
+          <div class="kpi-card"><div class="kpi-label">Pending release</div><div class="kpi-value">$3,200</div><div class="kpi-delta">Awaiting client sign-off</div></div>
+          <div class="kpi-card"><div class="kpi-label">Platform fee (UDF)</div><div class="kpi-value">5.0%</div><div class="kpi-delta">Standard specialist tier</div></div>
+        </section>
+
+        <section class="panel-card">
+          <div class="panel-head">
+            <div>
+              <h2>Transaction ledger</h2>
+              <p>Milestone payments and status updates</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Payment ID</th>
+                  <th>Project &amp; Milestone</th>
+                  <th>Counterparty</th>
+                  <th>Date</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                  <th style="text-align:right;">Action</th>
+                </tr>
+              </thead>
+              <tbody id="payments-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/live.js"></script>
+</body>
+</html>
